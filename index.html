@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Expence Tracker - Track Smarter, Split Easily & Save More</title>
-  <meta name="description" content="Expence Tracker is the ultimate offline-first expense manager and group bill splitting app for Android. Track daily expenses, manage roommate and trip splits, and secure your finances with biometrics.">
+  <title>Kharcha: Expense & Bill Split - Track Smarter, Split Easily & Save More</title>
+  <meta name="description" content="Kharcha: Expense & Bill Split is an offline expense manager and group bill splitting app for Android. Track daily spending and settle trips, roommates and shared bills.">
   <meta name="keywords" content="expense tracker, budget app, bill splitter, group expenses, money manager, personal finance, offline expense tracker, android finance app">
-  <meta name="author" content="Expence Tracker Team">
+  <meta name="author" content="Kharcha: Expense & Bill Split Team">
 
   <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Expence Tracker - Modern Expense & Group Settlement App">
+  <meta property="og:title" content="Kharcha: Expense & Bill Split - Modern Expense & Group Settlement App">
   <meta property="og:description" content="Effortlessly manage your daily budget and split group expenses without awkward IOUs. 100% private, offline-first, and ultra-secure.">
-  <meta property="og:image" content="play_store_assets/ChatGPT%20Image%20Sep%2026,%202026,%2005_39_45%20PM.png">
+  <meta property="og:image" content="play_store_assets/feature-graphic-1024x500.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="play_store_assets/app_icon.png">
@@ -24,7 +24,7 @@
 
   <style>
     /* ==========================================================================
-       Expence Tracker - Internal Design System & Styles
+       Kharcha: Expense & Bill Split - Internal Design System & Styles
        Modern Glassmorphic Dark Aesthetic with Vibrant Emerald & Indigo Accents
        ========================================================================== */
 
@@ -33,29 +33,29 @@
       --font-heading: 'Outfit', 'Inter', sans-serif;
 
       /* Color Palette */
-      --bg-dark: #090D16;
-      --bg-card: rgba(18, 24, 38, 0.75);
-      --bg-card-hover: rgba(26, 34, 52, 0.85);
+      --bg-dark: #080C12;
+      --bg-card: rgba(17, 24, 35, 0.75);
+      --bg-card-hover: rgba(24, 33, 47, 0.85);
       --bg-card-border: rgba(255, 255, 255, 0.08);
-      --bg-card-border-glow: rgba(99, 102, 241, 0.4);
+      --bg-card-border-glow: rgba(61, 240, 176, 0.4);
 
-      --primary: #6366F1;
-      --primary-light: #818CF8;
-      --primary-dark: #4F46E5;
-      --primary-glow: rgba(99, 102, 241, 0.35);
+      --primary: #3DF0B0;
+      --primary-light: #3DF0B0;
+      --primary-dark: #0A8F86;
+      --primary-glow: rgba(61, 240, 176, 0.35);
 
-      --accent-green: #10B981;
-      --accent-green-glow: rgba(16, 185, 129, 0.3);
+      --accent-green: #12C897;
+      --accent-green-glow: rgba(18, 200, 151, 0.3);
       --accent-red: #EF4444;
       --accent-purple: #A855F7;
       --accent-amber: #F59E0B;
 
       --text-white: #FFFFFF;
-      --text-primary: #F3F4F6;
-      --text-secondary: #94A3B8;
-      --text-muted: #64748B;
+      --text-primary: #F3F6FA;
+      --text-secondary: #8793A6;
+      --text-muted: #8793A6;
 
-      --nav-bg: rgba(9, 13, 22, 0.85);
+      --nav-bg: rgba(8, 12, 18, 0.85);
       --nav-border: rgba(255, 255, 255, 0.06);
 
       --radius-sm: 8px;
@@ -106,7 +106,7 @@
       width: 650px;
       height: 650px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.16) 0%, rgba(99, 102, 241, 0) 70%);
+      background: radial-gradient(circle, rgba(61, 240, 176, 0.16) 0%, rgba(61, 240, 176, 0) 70%);
       filter: blur(80px);
       pointer-events: none;
       z-index: 0;
@@ -119,7 +119,7 @@
       width: 550px;
       height: 550px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, rgba(16, 185, 129, 0) 70%);
+      background: radial-gradient(circle, rgba(18, 200, 151, 0.12) 0%, rgba(18, 200, 151, 0) 70%);
       filter: blur(90px);
       pointer-events: none;
       z-index: 0;
@@ -132,7 +132,7 @@
       width: 600px;
       height: 600px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(168, 85, 247, 0.12) 0%, rgba(168, 85, 247, 0) 70%);
+      background: radial-gradient(circle, rgba(11, 143, 134, 0.12) 0%, rgba(11, 143, 134, 0) 70%);
       filter: blur(100px);
       pointer-events: none;
       z-index: 0;
@@ -166,13 +166,13 @@
     }
 
     .gradient-text {
-      background: linear-gradient(135deg, #FFFFFF 0%, #A5B4FC 50%, #6366F1 100%);
+      background: linear-gradient(135deg, #FFFFFF 0%, #7DFFD0 50%, #3DF0B0 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
 
     .gradient-text-green {
-      background: linear-gradient(135deg, #FFFFFF 0%, #6EE7B7 50%, #10B981 100%);
+      background: linear-gradient(135deg, #FFFFFF 0%, #7DFFD0 48%, #12C897 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -190,9 +190,9 @@
 
     .glass-card:hover {
       background: var(--bg-card-hover);
-      border-color: rgba(99, 102, 241, 0.3);
+      border-color: rgba(61, 240, 176, 0.3);
       transform: translateY(-4px);
-      box-shadow: var(--shadow-lg), 0 0 25px rgba(99, 102, 241, 0.15);
+      box-shadow: var(--shadow-lg), 0 0 25px rgba(61, 240, 176, 0.15);
     }
 
     /* Buttons */
@@ -213,14 +213,14 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #6366F1 0%, #4F46E5 100%);
+      background: linear-gradient(130deg, #12C897 0%, #0A8F86 52%, #0B5A78 100%);
       color: var(--text-white);
       box-shadow: 0 4px 20px var(--primary-glow);
     }
 
     .btn-primary:hover {
       transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 8px 30px rgba(99, 102, 241, 0.55);
+      box-shadow: 0 8px 30px rgba(61, 240, 176, 0.55);
     }
 
     .btn-secondary {
@@ -237,14 +237,14 @@
     }
 
     .btn-success {
-      background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+      background: linear-gradient(130deg, #12C897 0%, #0A8F86 52%, #0B5A78 100%);
       color: var(--text-white);
       box-shadow: 0 4px 20px var(--accent-green-glow);
     }
 
     .btn-success:hover {
       transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 8px 30px rgba(16, 185, 129, 0.5);
+      box-shadow: 0 8px 30px rgba(18, 200, 151, 0.5);
     }
 
     /* Navbar */
@@ -361,8 +361,8 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(99, 102, 241, 0.12);
-      border: 1px solid rgba(99, 102, 241, 0.3);
+      background: rgba(61, 240, 176, 0.12);
+      border: 1px solid rgba(61, 240, 176, 0.3);
       padding: 6px 16px;
       border-radius: var(--radius-full);
       font-size: 0.85rem;
@@ -381,9 +381,9 @@
     }
 
     @keyframes pulseDot {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-      70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(18, 200, 151, 0.7); }
+      70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(18, 200, 151, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(18, 200, 151, 0); }
     }
 
     .hero-title {
@@ -442,7 +442,7 @@
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.03) 100%);
       border: 1px solid rgba(255, 255, 255, 0.2);
       border-radius: 46px;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 45px rgba(99, 102, 241, 0.25);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 45px rgba(61, 240, 176, 0.25);
       backdrop-filter: blur(12px);
     }
 
@@ -467,7 +467,7 @@
       position: absolute;
       padding: 12px 18px;
       border-radius: var(--radius-md);
-      background: rgba(18, 24, 38, 0.9);
+      background: rgba(17, 24, 35, 0.9);
       backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: var(--shadow-md);
@@ -506,12 +506,12 @@
     }
 
     .badge-icon.green {
-      background: rgba(16, 185, 129, 0.2);
+      background: rgba(18, 200, 151, 0.2);
       color: var(--accent-green);
     }
 
     .badge-icon.purple {
-      background: rgba(99, 102, 241, 0.2);
+      background: rgba(61, 240, 176, 0.2);
       color: var(--primary-light);
     }
 
@@ -587,21 +587,21 @@
     }
 
     .feature-icon-box.indigo {
-      background: rgba(99, 102, 241, 0.15);
-      color: #818CF8;
-      border: 1px solid rgba(99, 102, 241, 0.3);
+      background: rgba(61, 240, 176, 0.15);
+      color: #3DF0B0;
+      border: 1px solid rgba(61, 240, 176, 0.3);
     }
 
     .feature-icon-box.emerald {
-      background: rgba(16, 185, 129, 0.15);
-      color: #34D399;
-      border: 1px solid rgba(16, 185, 129, 0.3);
+      background: rgba(18, 200, 151, 0.15);
+      color: #3DF0B0;
+      border: 1px solid rgba(18, 200, 151, 0.3);
     }
 
     .feature-icon-box.purple {
-      background: rgba(168, 85, 247, 0.15);
+      background: rgba(11, 143, 134, 0.15);
       color: #C084FC;
-      border: 1px solid rgba(168, 85, 247, 0.3);
+      border: 1px solid rgba(11, 143, 134, 0.3);
     }
 
     .feature-icon-box.amber {
@@ -661,13 +661,13 @@
 
     .showcase-tab:hover {
       background: rgba(255, 255, 255, 0.06);
-      border-color: rgba(99, 102, 241, 0.3);
+      border-color: rgba(61, 240, 176, 0.3);
     }
 
     .showcase-tab.active {
-      background: rgba(99, 102, 241, 0.12);
+      background: rgba(61, 240, 176, 0.12);
       border-color: var(--primary);
-      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.15);
+      box-shadow: 0 4px 20px rgba(61, 240, 176, 0.15);
     }
 
     .tab-num {
@@ -678,7 +678,7 @@
       width: 32px;
       height: 32px;
       border-radius: 50%;
-      background: rgba(99, 102, 241, 0.15);
+      background: rgba(61, 240, 176, 0.15);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -708,7 +708,7 @@
       padding: 10px;
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.02) 100%);
       border: 1px solid rgba(255, 255, 255, 0.2);
-      box-shadow: var(--shadow-lg), 0 0 50px rgba(99, 102, 241, 0.2);
+      box-shadow: var(--shadow-lg), 0 0 50px rgba(61, 240, 176, 0.2);
     }
 
     .showcase-img-holder {
@@ -772,7 +772,7 @@
     .carousel-card:hover {
       transform: translateY(-8px) scale(1.02);
       border-color: var(--primary);
-      box-shadow: var(--shadow-lg), 0 0 30px rgba(99, 102, 241, 0.25);
+      box-shadow: var(--shadow-lg), 0 0 30px rgba(61, 240, 176, 0.25);
     }
 
     .carousel-card img {
@@ -807,7 +807,7 @@
       font-family: var(--font-heading);
       font-size: 1.3rem;
       font-weight: 800;
-      color: #fff;
+      color: #032A1D;
       box-shadow: 0 0 20px var(--primary-glow);
     }
 
@@ -885,14 +885,14 @@
     }
 
     .cta-banner {
-      background: linear-gradient(135deg, rgba(30, 27, 75, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
-      border: 1px solid rgba(99, 102, 241, 0.4);
+      background: linear-gradient(135deg, rgba(11, 90, 120, 0.55) 0%, rgba(8, 12, 18, 0.96) 100%);
+      border: 1px solid rgba(61, 240, 176, 0.4);
       border-radius: var(--radius-xl);
       padding: 60px 48px;
       text-align: center;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), 0 0 50px rgba(99, 102, 241, 0.2);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), 0 0 50px rgba(61, 240, 176, 0.2);
     }
 
     .cta-banner h2 {
@@ -918,7 +918,7 @@
     /* Footer */
     .footer {
       border-top: 1px solid var(--nav-border);
-      background: rgba(9, 13, 22, 0.95);
+      background: rgba(8, 12, 18, 0.95);
       padding: 60px 0 30px 0;
       position: relative;
       z-index: 1;
@@ -1062,9 +1062,9 @@
   <!-- Navigation Bar -->
   <nav class="navbar" id="mainNavbar">
     <div class="container nav-container">
-      <a href="index.html" class="brand" aria-label="Expence Tracker Home">
-        <img src="play_store_assets/app_icon.png" alt="Expence Tracker Logo" width="42" height="42">
-        <span>Expence<span class="gradient-text-green">Tracker</span></span>
+      <a href="index.html" class="brand" aria-label="Kharcha: Expense & Bill Split Home">
+        <img src="play_store_assets/app_icon.png" alt="Kharcha: Expense & Bill Split Logo" width="42" height="42">
+        <span>Khar<span class="gradient-text-green">cha</span></span>
       </a>
 
       <ul class="nav-links" id="navLinks">
@@ -1076,7 +1076,7 @@
       </ul>
 
       <div class="nav-cta">
-        <a href="https://play.google.com/store/apps/details?id=com.appdev.expencetracker" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="navDownloadBtn">
+        <a href="https://play.google.com/store/apps/details?id=com.professorstudio.kharcha" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="navDownloadBtn">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M3.609 1.814L13.793 12 3.61 22.186c-.378-.372-.61-.904-.61-1.503V3.317c0-.599.232-1.131.609-1.503zM15.207 13.414l2.672 2.672-12.87 7.422 10.198-10.094zm0-2.828L5.009.492l12.87 7.422-2.672 2.672zm1.414 1.414l3.864-2.228c.849-.49.849-1.288 0-1.777l-3.864-2.228-2.122 2.121 2.122 2.122z"/>
           </svg>
@@ -1109,7 +1109,7 @@
         </p>
 
         <div class="hero-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.appdev.expencetracker" target="_blank" rel="noopener noreferrer" class="btn btn-success" id="heroDownloadBtn">
+          <a href="https://play.google.com/store/apps/details?id=com.professorstudio.kharcha" target="_blank" rel="noopener noreferrer" class="btn btn-success" id="heroDownloadBtn">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M3.609 1.814L13.793 12 3.61 22.186c-.378-.372-.61-.904-.61-1.503V3.317c0-.599.232-1.131.609-1.503zM15.207 13.414l2.672 2.672-12.87 7.422 10.198-10.094zm0-2.828L5.009.492l12.87 7.422-2.672 2.672zm1.414 1.414l3.864-2.228c.849-.49.849-1.288 0-1.777l-3.864-2.228-2.122 2.121 2.122 2.122z"/>
             </svg>
@@ -1137,8 +1137,8 @@
             <p>Group Splits</p>
           </div>
           <div class="stat-item">
-            <h3>Biometric</h3>
-            <p>Vault Security</p>
+            <h3>Light</h3>
+            <p>&amp; dark theme</p>
           </div>
         </div>
       </div>
@@ -1147,7 +1147,7 @@
       <div class="hero-visual">
         <div class="phone-mockup-wrap">
           <div class="phone-screen">
-            <img src="play_store_assets/Screenshot_1.png" alt="Expence Tracker Dashboard Preview" loading="eager">
+            <img src="play_store_assets/screens/home.png" alt="Kharcha home screen with balance, income and spending" loading="eager">
           </div>
 
           <!-- Floating Badges -->
@@ -1202,7 +1202,7 @@
             </svg>
           </div>
           <h3>Group Settlements & Shared Bills</h3>
-          <p>Going on a road trip, living with roommates, or organizing an office lunch? Split bills equally or custom-share with zero confusion.</p>
+          <p>Going on a road trip, living with roommates, or organizing an office lunch? Split a bill across the people who shared it, and see who gets money back.</p>
         </div>
 
         <div class="glass-card feature-card">
@@ -1224,8 +1224,8 @@
               <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
             </svg>
           </div>
-          <h3>Biometric Fingerprint Lock</h3>
-          <p>Your financial diary is nobody else's business. Enable Android Biometric Prompt to secure the app with your fingerprint or PIN.</p>
+          <h3>Group invitations you control</h3>
+          <p>Choose whether group requests join automatically, wait for your confirmation, or stay blocked. Your invite rule lives in Settings.</p>
         </div>
 
         <div class="glass-card feature-card">
@@ -1261,7 +1261,7 @@
       <div class="section-header">
         <span class="section-tag">Interactive Preview</span>
         <h2 class="section-title">Designed with modern visual elegance</h2>
-        <p class="section-subtitle">Click through the real app screens below to see how Expence Tracker simplifies your money management.</p>
+        <p class="section-subtitle">Click through the real app screens below to see how Kharcha: Expense & Bill Split simplifies your money management.</p>
       </div>
 
       <div class="showcase-wrapper">
@@ -1294,32 +1294,32 @@
           <div class="showcase-tab" data-target="screen-4" role="tab" tabindex="0">
             <div class="tab-num">04</div>
             <div class="tab-info">
-              <h4>Group Ledger & Debt Solver</h4>
-              <p>Clear calculation of who owes whom with one-tap settlement.</p>
+              <h4>Group balances</h4>
+              <p>See who gets money back and who owes, then settle from the group.</p>
             </div>
           </div>
 
           <div class="showcase-tab" data-target="screen-5" role="tab" tabindex="0">
             <div class="tab-num">05</div>
             <div class="tab-info">
-              <h4>Analytics & Category Breakdown</h4>
-              <p>Insightful charts revealing spending habits and savings trends.</p>
+              <h4>Split any group expense</h4>
+              <p>Choose who paid and who shares, with the amount per person shown before you save.</p>
             </div>
           </div>
 
           <div class="showcase-tab" data-target="screen-6" role="tab" tabindex="0">
             <div class="tab-num">06</div>
             <div class="tab-info">
-              <h4>Custom Settings & Security</h4>
-              <p>Biometrics, currency formatting, dark aesthetics, and backup options.</p>
+              <h4>Insights by category</h4>
+              <p>Week, month and year charts that show where the money went.</p>
             </div>
           </div>
 
           <div class="showcase-tab" data-target="screen-7" role="tab" tabindex="0">
             <div class="tab-num">07</div>
             <div class="tab-info">
-              <h4>Detailed Transactions Ledger</h4>
-              <p>Filter by date, category, or type to inspect every single transaction.</p>
+              <h4>Settings that match you</h4>
+              <p>Currency, light or dark theme, notifications, and who can add you to a group.</p>
             </div>
           </div>
         </div>
@@ -1327,13 +1327,13 @@
         <!-- Phone Mockup Display Frame -->
         <div class="showcase-preview-frame">
           <div class="showcase-img-holder">
-            <img src="play_store_assets/Screenshot_1.png" alt="Expence Tracker Dashboard" id="screen-1" class="active">
-            <img src="play_store_assets/Screenshot_2.png" alt="Add Transaction Sheet" id="screen-2">
-            <img src="play_store_assets/Screenshot_3.png" alt="Group Settlement Hub" id="screen-3">
-            <img src="play_store_assets/Screenshot_4.png" alt="Group Expense Ledger" id="screen-4">
-            <img src="play_store_assets/Screenshot_5.png" alt="Analytics Breakdown" id="screen-5">
-            <img src="play_store_assets/Screenshot_6.png" alt="Settings & Biometrics" id="screen-6">
-            <img src="play_store_assets/Screenshot_7.png" alt="Detailed Transactions Ledger" id="screen-7">
+            <img src="play_store_assets/screens/home.png" alt="Kharcha home screen" id="screen-1" class="active">
+            <img src="play_store_assets/screens/add.png" alt="Add transaction sheet" id="screen-2">
+            <img src="play_store_assets/screens/groups.png" alt="Settlements and groups" id="screen-3">
+            <img src="play_store_assets/screens/group.png" alt="Group balances" id="screen-4">
+            <img src="play_store_assets/screens/split.png" alt="Add group expense" id="screen-5">
+            <img src="play_store_assets/screens/insights.png" alt="Insights chart" id="screen-6">
+            <img src="play_store_assets/screens/settings.png" alt="Settings" id="screen-7">
           </div>
         </div>
       </div>
@@ -1351,25 +1351,28 @@
 
       <div class="carousel-container" aria-label="Screenshots Carousel">
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_1.png" alt="Screenshot 1: Overview" loading="lazy">
+          <img src="play_store_assets/01-screenshot-1080x1920.png" alt="Home balance and spending" loading="lazy">
         </div>
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_2.png" alt="Screenshot 2: Add Expense" loading="lazy">
+          <img src="play_store_assets/02-screenshot-1080x1920.png" alt="Split bills and settle up" loading="lazy">
         </div>
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_3.png" alt="Screenshot 3: Groups" loading="lazy">
+          <img src="play_store_assets/03-screenshot-1080x1920.png" alt="Group balances" loading="lazy">
         </div>
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_4.png" alt="Screenshot 4: Group Splits" loading="lazy">
+          <img src="play_store_assets/04-screenshot-1080x1920.png" alt="Add an expense" loading="lazy">
         </div>
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_5.png" alt="Screenshot 5: Analytics" loading="lazy">
+          <img src="play_store_assets/05-screenshot-1080x1920.png" alt="Split a group expense" loading="lazy">
         </div>
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_6.png" alt="Screenshot 6: Settings" loading="lazy">
+          <img src="play_store_assets/06-screenshot-1080x1920.png" alt="Spending insights" loading="lazy">
         </div>
         <div class="carousel-card">
-          <img src="play_store_assets/Screenshot_7.png" alt="Screenshot 7: Ledger" loading="lazy">
+          <img src="play_store_assets/07-screenshot-1080x1920.png" alt="Light and dark theme" loading="lazy">
+        </div>
+        <div class="carousel-card">
+          <img src="play_store_assets/08-screenshot-1080x1920.png" alt="Settings, currency and invite rules" loading="lazy">
         </div>
       </div>
     </div>
@@ -1380,7 +1383,7 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Simple & Seamless</span>
-        <h2 class="section-title">How Expence Tracker works in 3 easy steps</h2>
+        <h2 class="section-title">How Kharcha: Expense & Bill Split works in 3 easy steps</h2>
         <p class="section-subtitle">Zero complicated setups. Download, open, and achieve financial clarity in under two minutes.</p>
       </div>
 
@@ -1412,17 +1415,17 @@
       <div class="section-header">
         <span class="section-tag">Frequently Asked Questions</span>
         <h2 class="section-title">Got questions? We've got answers</h2>
-        <p class="section-subtitle">Everything you need to know about privacy, security, and using Expence Tracker.</p>
+        <p class="section-subtitle">Everything you need to know about privacy, security, and using Kharcha: Expense & Bill Split.</p>
       </div>
 
       <div class="faq-list">
         <div class="faq-item open">
           <button class="faq-question">
-            <span>Is Expence Tracker completely free to use?</span>
+            <span>Is Kharcha: Expense & Bill Split completely free to use?</span>
             <span class="faq-toggle-icon">&#10010;</span>
           </button>
           <div class="faq-answer">
-            <p>Yes! Expence Tracker is free to download and use. You can track unlimited transactions, create unlimited groups, split shared expenses, and access financial analytics without any subscription walls.</p>
+            <p>Kharcha is free to download. You can track transactions and see insights. The free plan includes 10 groups you create. Groups someone else adds you to do not count toward that limit.</p>
           </div>
         </div>
 
@@ -1432,7 +1435,7 @@
             <span class="faq-toggle-icon">&#10010;</span>
           </button>
           <div class="faq-answer">
-            <p>No. Expence Tracker operates on an offline-first architecture. All your transaction records, groups, and balances are stored securely in a local database directly on your device. We do not sell or upload your personal financial ledger to any external servers.</p>
+            <p>No. Kharcha: Expense & Bill Split operates on an offline-first architecture. All your transaction records, groups, and balances are stored securely in a local database directly on your device. We do not sell or upload your personal financial ledger to any external servers.</p>
           </div>
         </div>
 
@@ -1448,11 +1451,11 @@
 
         <div class="faq-item">
           <button class="faq-question">
-            <span>Can I lock the app with my fingerprint?</span>
+            <span>Can I choose who adds me to a group?</span>
             <span class="faq-toggle-icon">&#10010;</span>
           </button>
           <div class="faq-answer">
-            <p>Yes. In the Settings tab, you can enable Biometric Security. Once enabled, Expence Tracker utilizes the Android BiometricPrompt hardware security module to require your fingerprint or device PIN before opening.</p>
+            <p>Yes. After you sign in, Settings has Who can add me. You can join group requests automatically, review each one first, or block new requests.</p>
           </div>
         </div>
 
@@ -1476,7 +1479,7 @@
         <h2>Start Tracking Smarter Today</h2>
         <p>Take charge of your personal budget and split group expenses without awkward conversations. Free, private, and beautifully crafted for Android.</p>
         <div class="cta-buttons">
-          <a href="https://play.google.com/store/apps/details?id=com.appdev.expencetracker" target="_blank" rel="noopener noreferrer" class="btn btn-success" style="font-size: 1.05rem; padding: 15px 36px;">
+          <a href="https://play.google.com/store/apps/details?id=com.professorstudio.kharcha" target="_blank" rel="noopener noreferrer" class="btn btn-success" style="font-size: 1.05rem; padding: 15px 36px;">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M3.609 1.814L13.793 12 3.61 22.186c-.378-.372-.61-.904-.61-1.503V3.317c0-.599.232-1.131.609-1.503zM15.207 13.414l2.672 2.672-12.87 7.422 10.198-10.094zm0-2.828L5.009.492l12.87 7.422-2.672 2.672zm1.414 1.414l3.864-2.228c.849-.49.849-1.288 0-1.777l-3.864-2.228-2.122 2.121 2.122 2.122z"/>
             </svg>
@@ -1496,8 +1499,8 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="brand">
-            <img src="play_store_assets/app_icon.png" alt="Expence Tracker Logo" width="38" height="38">
-            <span>Expence<span class="gradient-text-green">Tracker</span></span>
+            <img src="play_store_assets/app_icon.png" alt="Kharcha: Expense & Bill Split Logo" width="38" height="38">
+            <span>Khar<span class="gradient-text-green">cha</span></span>
           </a>
           <p>Next-generation expense tracking and group settlement ledger for Android. Designed for speed, aesthetic beauty, and complete financial privacy.</p>
         </div>
@@ -1517,7 +1520,7 @@
           <ul>
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="privacy.html#data-security">Data Protection</a></li>
-            <li><a href="privacy.html#biometric-policy">Biometrics Policy</a></li>
+            <li><a href="privacy.html#account-details">Account details</a></li>
             <li><a href="privacy.html#contact-us">Contact Developer</a></li>
           </ul>
         </div>
@@ -1525,16 +1528,16 @@
         <div class="footer-col">
           <h4>Download App</h4>
           <ul>
-            <li><a href="https://play.google.com/store/apps/details?id=com.appdev.expencetracker" target="_blank" rel="noopener noreferrer">Google Play Store &rarr;</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.professorstudio.kharcha" target="_blank" rel="noopener noreferrer">Google Play Store &rarr;</a></li>
             <li><a href="#features">100% Offline Database</a></li>
             <li><a href="#features">Group Bill Splitting</a></li>
-            <li><a href="#features">Biometric Security</a></li>
+            <li><a href="#features">Group invitations</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 Expence Tracker. All rights reserved.</p>
+        <p>&copy; 2026 Kharcha: Expense & Bill Split. All rights reserved.</p>
         <p>Built with Android Jetpack & Modern Web Standards</p>
       </div>
     </div>
@@ -1612,7 +1615,7 @@
       if (navbar) {
         window.addEventListener('scroll', () => {
           if (window.scrollY > 40) {
-            navbar.style.background = 'rgba(9, 13, 22, 0.96)';
+            navbar.style.background = 'rgba(8, 12, 18, 0.96)';
             navbar.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.5)';
           } else {
             navbar.style.background = 'var(--nav-bg)';
@@ -1622,7 +1625,7 @@
       }
 
       // 5. Google Play Store redirect enhancement for all Play Store buttons
-      const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.appdev.expencetracker';
+      const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.professorstudio.kharcha';
       document.querySelectorAll('a[href*="play.google.com"]').forEach((btn) => {
         btn.addEventListener('click', (e) => {
           // Normal link navigation handles opening in new tab
